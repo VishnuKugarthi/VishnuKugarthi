@@ -1,6 +1,6 @@
 # Hi, I'm Vishnu Teja Kugarthi
 
-Senior Full-Stack Engineer and AI Integration Specialist with 7+ years of experience building scalable enterprise web applications across banking, medical, and analytical domains.
+Senior Full-Stack Engineer and AI Integration Specialist with 8+ years of experience building scalable enterprise web applications across banking, medical, and analytical domains.
 
 ## About me
 - Based in Bengaluru, India.
